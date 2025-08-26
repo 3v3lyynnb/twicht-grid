@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Twitch</title>
+
+    <style>
+
+   .container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+    gap: 8px;
+}
+    
+.a {
+    grid-column: span 12 / span 12;
+    background-color: blueviolet;
+    
+    
+}
+
+.b {
+    grid-column: span 2 / span 2;
+    grid-row: span 7 / span 7;
+    grid-row-start: 2;
+    background-color: darkgray;
+}
+
+.c {
+    grid-column: span 10 / span 10;
+    grid-row: span 7 / span 7;
+    grid-column-start: 3;
+    grid-row-start: 2;
+}
+    
+
+/* incorporo e media querie de resolución 1200px el  */
+@media (min-width: 1200px) and (max-width: 4000px) {
+  
+    .a {
+    grid-column: span 12 / span 12;
+    background-color: blueviolet;
+ 
+
+}
+
+.b {
+    grid-row: span 7 / span 7;
+    grid-row-start: 2;
+    grid-column-start: 1;
+    height: 100vh;
+    background-color: darkgray;
+}
+
+.c {
+    grid-column: span 11 / span 11;
+    grid-row: span 7 / span 7;
+    grid-row-start: 2;
+    grid-column-start: 3;
+    height: 100vh;
+    background-color: cadetblue;
+}
+        
+
+}
+
+/* incorporo e media querie de resolución 1200px el  */
+@media (min-width: 100px) and (max-width: 1199px) {
+
+    .a {
+    grid-column: span 12 / span 12;
+}
+
+.b {
+    grid-row: span 7 / span 7;
+    grid-row-start: 2;
+    grid-column-start: 1;
+    height: 100vh;
+    background-color: darkgray;
+}
+
+.c {
+    grid-column: span 11 / span 11;
+    grid-row: span 7 / span 7;
+    grid-row-start: 2;
+    grid-column-start: 2;
+    height: 100vh;
+    background-color: cadetblue;
+}
+
+
+
+}
+
+</style>
+
+</head>
+<body>
+
+    <div class="container">
+        <header class="a"> Explorar </header>
+        <nav class="b"> 2 </nav>
+        <section class="c"> 3 </section>
+    </div>
+    
+</body>
+</html>
